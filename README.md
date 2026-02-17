@@ -75,7 +75,7 @@ pip install -r requirements.txt
 6. Compare results with published metrics.
 
 ## Data Availability
-The archived version of this repository is available via Zenodo:
+The archived version of this repository is available via Zenodo:DOI: 10.5281/zenodo.18671064
 
 ## Ethical Considerations
 The dataset contains publicly available Twitter data collected via the official API. No private data or personal identifiers are distributed beyond publicly accessible tweet IDs. Redistribution complies with Twitter’s data-sharing policies.
